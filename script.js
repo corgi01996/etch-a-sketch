@@ -9,6 +9,9 @@ function createGrid(squaresPerSide) {
         square.style.width = `${squareSize}px`;
         square.style.height = `${squareSize}px`;
         container.appendChild(square);
+        square.addEventListener("mouseenter", () => {
+            square.style.backgroundColor = "black";
+        });
     }
 }
 
